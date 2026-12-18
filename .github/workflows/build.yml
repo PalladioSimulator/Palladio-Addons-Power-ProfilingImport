@@ -6,7 +6,7 @@ jobs:
   Palladio-Addons-Power-ProfilingImport:
     uses: PalladioSimulator/Palladio-Build-ActionsPipeline/.github/workflows/build.yml@master
     with:
-      use-display-output:false
+      use-display-output: false
       no-caching: true
       deploy-updatesite: 'releng/org.palladiosimulator.power-profilingimport.updatesite/target/repository'
     secrets:
